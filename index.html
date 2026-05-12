@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5b2a86">
+  <title>國立清華大學 EMBA 26 · 畢業紀念冊</title>
+  <link rel="stylesheet" href="assets/page-flip.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="toolbar">
+    <div class="brand"><span class="dot"></span><span id="title">清華 EMBA 26 · 畢業紀念冊</span></div>
+    <div class="controls">
+      <button id="first" title="第一頁">«</button>
+      <button id="prev" title="上一頁（←）">‹</button>
+      <span id="indicator">— / —</span>
+      <button id="next" title="下一頁（→）">›</button>
+      <button id="last" title="最後一頁">»</button>
+      <form id="goto-form" autocomplete="off">
+        <input id="goto" type="number" min="1" inputmode="numeric" placeholder="跳頁">
+      </form>
+      <button id="fullscreen" title="全螢幕">⛶</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <div id="book-wrap">
+      <div id="book" aria-label="畢業紀念冊翻頁區"></div>
+    </div>
+  </main>
+
+  <div id="boot">載入中…</div>
+
+  <script src="assets/page-flip.browser.js"></script>
+  <script src="assets/manifest.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
